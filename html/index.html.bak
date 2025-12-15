@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Penny Juice - Healthy Lifestyle Website</title>
+        <meta name="Keywords" content="Las Vegas, Healthy Lifestyle, Pre School, Juices">
+        <meta name="author" content="Marcus Chauvette">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="../css/mystyle.css" />
+        <link href="https://fonts.googleapis.com/css2?family=Delius&display=swap" rel="stylesheet">                     <!--     Google Font     -->
+        <script src="script.js"></script>  
+    </head>
+    <body>
+        <div id="container">
+            <div id="header">
+                    <div class="logo">
+                       <a href="index.html">
+                       <img src="../images/PJLogo_optimized.png" width="440">
+                        </a>
+                    </div>
+                <div id="content">
+                   <div class="signin">
+                       Sign In | Cart
+                   </div>
+                                        <div id="nav">                                                                       <!-- #nav start -->
+                                        <ul>                                                                                <!-- ul -->
+                                            <li><a href="../html/about.html">About Us</a></li>                              <!-- ul li -->
+                                            <li><a href="../html/flavors.html">Flavors</a>
+                                                <ul>                                                                        <!-- Dropdown Box begin under flavors (ul li ul-->
+                                                <li><a href="../html/mangolime.html">Mango Lime</a></li>                    <!-- Dropdown links start (ul li ul li) -->
+                                                <li><a href="../html/kiwiapple.html">Kiwi Apple</a></li>
+                                                <li><a href="../html/watermelonorange.html">Watermelon Orange</a></li>
+                                                </ul>                                                                       <!-- Dropdown Box end under flavors -->  
+                                            </li>
+                        <li><a href="../html/gallery.html">Gallery</a></li>                                                    <!-- Back to ul li -->
+                        <li><a href="../html/order.html">Order</a></li>
+                        <li><a href="../html/contact.html">Contact Us</a></li>
+                    </ul>                                                                                                        <!-- End ul for navigation -->
+                        <div class="socialicons_nav">
+                          <img src="../images/fb_social.png">
+                          <img src="../images/insta_social.png">
+                          <img src="../images/x_social.png">
+                        </div>
+                    </div>
+                        
+                        <div class="slider_images">
+                          
+add slider
+                           <img src="../images/sliderimg.gif" alt="Penny Juice Healthy Natural Flavors & Ingredients">
+                        </div>
+
+                    <div class="flex-container">
+                        <div class="body_text_left">
+                            <h2>Our Company</h2>
+                            <p>
+                                Welcome to Penny Juice, where family, flavor and freshness come together. We provide fresh 
+                                juices for children in every situation. From daycare centers to classrooms across the country
+                                we are fully invested to providing the highest quality for you and your children. At Penny Juice
+                                you're not a customer, you're family.
+                                
+                                <br>
+                                <br>
+                                Penny Juice is not just a company, we are a family that cares about the well being and 
+                                quality products that your family consumes as if you were part of ours. Our family owned 
+                                business is unlike any other brands and we offer unique flavors for our juice that are
+                                not only delicious, but we also care about nutritional content, freshness, and making
+                                sure that the delicious juice we provide is the best for your children. 
+                                <br><br>
+                            </p>
+                        </div>
+                        <div class="divider"><img src="../images/v_div.jpg"></div>
+                        <div class="body_text_right">
+                            <h2>What's New</h2>
+                            <p>
+                                We have added new flavors to our lineup!
+                                <br>
+                                <br>
+                                Our new release of our summer flavors include, Mango Lime, Kiwi Apple & Watermelon Orange! We will continue to
+                                add to our flavors based on your feedback. In the meantime,
+                                if there are any ideas you may have please contact us with your suggestions and we'll make it happen!
+                                <br><br>
+                                ~ Penny Juice
+                            </p>
+                        </div>
+                    </div>
+                    <br><br><br><br>
+                </div>
+            </div>
+        </div>
+          <footer class="footer">
+              <div class="socialicons">
+                  <img src="../images/fb_social.png">
+                  <img src="../images/insta_social.png">
+                  <img src="../images/x_social.png">
+              </div>
+              <p>Copyright &copy; Penny Juice 2025. The content on this website is owned by us and our licensors.</p>
+            </footer>
+    </body>
+    
+</html>

@@ -1,0 +1,376 @@
+@charset "utf-8";
+/* CSS Document */
+
+                        /************    ID Section Start    ***********/
+
+
+/* Notes
+ * Some of these CSS properties may be redundant, I have been going through trying to find them as I go along but I have been changing
+ *          them around so much to get the right layout I may have missed some.
+ * 
+ * Nav Bar: #nav - I made the navigation bar an ID instead of a class out of old habits before I realized it and I figured that changing it to a class 
+ *          wasn't really called for since we are not going too expansive on how big the site is.
+ * 
+ * 
+ * Nav Hover: Hover States for parent links have been added to let the user know that they are hovering over flavors while navigating the dropdown
+ * 
+ * Google Font: I have added a custom Google font to the pages to give an extra visual touch that feels more friendly, this is defined under head in the index page
+ *                      <link href="https://fonts.googleapis.com/css2?family=Delius&display=swap" rel="stylesheet">
+*/
+
+                                /* Navigation Menu code start */
+#nav{
+    background-color: #a17ac4;
+    padding: 0 10px;
+    position: relative;
+    z-index: 999;
+}
+                                            /* begin ul rules styling for navigation bar */
+#nav ul {
+  list-style-type: none;
+  display: flex;
+  margin: 0 auto;
+  padding: 0;
+  background-color: #a17ac4;
+  justify-content: center;
+  font-family: 'Delius', cursive;
+  font-weight: bold;
+  font-size: 15px;
+}
+                                            /* Display list under flavors on nav bar */
+#nav ul li {
+    position: relative;    
+}
+                                            /*Horizontal List for Navigation Links level 1*/
+#nav ul li a {
+    display: block;
+    padding: 10px 15px;
+    text-decoration: none;
+    color: white;
+}
+                                            /*Hover state for link */
+#nav ul li a:hover {
+    color: #ffa800;
+}
+                                                /* Hover style for parent link of dropdown when in dropdown to show link that is hovered over while navigating list */
+#nav ul li:hover > a {
+    color: #ffa800;
+    background-color: #4b0061;
+    border-radius: 0 0 5px 5px;
+    
+}
+                                    /*Dropdown box style & state */
+#nav ul li ul {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: #e69bfc;
+    min-width: 180px;
+    z-index: 1000;
+    font-size: 10px;
+    border-radius: 0 0 10px 10px;
+
+}
+#nav ul li ul li {                            /*Stack links vertical within dropdown*/
+    display: block;
+}
+                                            /* Change Display from the above ul li ul display state 'none' to display 'block' dropdown when hovered */
+#nav ul li:hover ul {
+    display: block;
+}
+                                            /* Hover Color for dropdown box link background when hovered*/
+#nav ul li ul li a:hover {
+    background-color: #a04ab4;
+}
+#nav ul li a.active {
+    font-weight: 900;
+    color: #ffa800;
+    background-color: #4b0061;
+    border-radius: 0 0 5px 5px;
+}
+                                /*Nav Menu END*/
+
+#container{                                    /* Parent Container for all content - flex single column */
+    width:1200px;
+    margin-left: auto;
+    margin-right: auto;
+    flex: 1;
+}
+#flex-container-about{                                /*Flex Container for about us page content */
+    display:flex;
+    align-items: flex-start;
+    justify-content:flex-start;
+    padding-top: 100px;
+    padding-right: 20px;
+    
+}
+#flex-container-about img {                            /* Flex container rules for about us image */
+    flex-shrink: 0;
+    width: 500px;
+    height: auto;
+    padding-right: 20px;
+}
+#flex-container-contact{                                /*Flex Container for contact page content */
+    display:flex;
+    align-items: flex-start;
+    justify-content:flex-start;
+    padding-top: 50px;
+    padding-right: 20px;
+    
+}
+
+#flex-container-flavors{
+    padding-top: 50px;
+    text-align:center;
+}
+#flex-container1{                                /*Flex Container for about us page content */
+    display:flex;
+    align-items: flex-start;
+    justify-content:flex-start;
+    padding-top: 20px;
+    padding-right: 20px;
+    
+}
+#flex-container1 img{
+    padding-right: 20px;
+}
+
+#header {                                        /* Center Logo above nav bar */
+    text-align: center;
+}
+#content {                                        /*Align text left within flex container for body copy in flex containers 1 & 2 */
+    text-align: left;
+}
+#wowslider-container0{
+    padding-top: 5px;
+}
+                    /************    ID Section End    ;***********/
+
+/************ DIV Class Section Start ***********/
+
+body {
+    background-image:url("../images/background_1366x768.png");
+    background-size: cover;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;                                /* use full screen to push footer flush - delete gap between footer & bottom of the screen */
+    padding: 0;
+
+}
+
+a {
+    text-decoration: none;
+}
+
+h1,h2,h3 {
+    margin: 0;
+}
+
+h2 {
+    font-size: 23px;
+    font-weight:900;
+    color: #fc7f00;
+    font-family: 'Delius', cursive;
+}
+
+.header {
+    text-align: center;
+    padding: 10px;
+
+}
+.logo img{
+    margin-top: 20px;
+}
+
+.body-text {
+    flex: 1;
+    color: black;
+    font-size: 14px;
+    line-height:1.2;
+    font-family: 'Delius', cursive;
+}                                                    /*Flex Container for index body text*/
+.flex-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    margin-top: 20px;
+}                                                    /*body text within Flex Container - flex 2 for 2/3*/
+.body_text_left{
+    flex: 2;
+    color: black;
+    font-size: 14px;
+    line-height: 1.4;
+    font-family: 'Delius', cursive;                    /*     Google Font     */
+}                                                        /*body text within parent flex container - flex 1 for 1/3*/
+.body_text_right {
+    flex: 1;
+    color: black;
+    font-size: 12px;
+    line-height: 1.4;
+    padding: 20px;
+    border-radius: 6px;
+    background: #dcc5f7;
+    font-family: 'Delius', cursive;                    /*    Google Font    */
+}
+.body-text h2 {
+    margin-top: 0;
+    color: #ff5900;
+    text-align: left;
+}
+.body-text-contact {
+    flex: 1;
+    color: black;
+    font-size: 14px;
+    padding-left:20px;
+    padding-right:20px;
+    line-height:1.2;
+    font-family: 'Delius', cursive;
+    text-align:left;
+}
+.body-text-contact h2 {
+    margin-top: 0;
+    color: #ff5900;
+    text-align: center;
+}
+.body-text-contact p {
+    margin-top: 0;
+    color: #070707;
+    text-align: center;
+}
+.footer {                                            /* Footer rules - I used flex direction in this to keep the alignment flow from top to bottom and the icons above, to the side looked unbalanced */
+    background-color: #a17ac4;
+    color: white;
+    max-width: 1200px;                                /* Width is defined here to match the #container id*/
+    width: 100%;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    flex-direction:column;
+    align-items: center;
+    padding: 10px 0 20px 0;
+    font-size: x-small;
+    margin: 0 auto;
+    margin-top: 0;
+    line-height: 1.2;
+    height: 40px;
+    
+}
+.footer p {                                    /* Copyright info paragraph rules */
+    margin: 0;
+    font-size: 8px;
+}
+.socialicons{                                    /* Social Media icons in the footer above copyright info */
+    margin-bottom: 0;
+}
+.socialicons img {
+    width: 30px;
+    margin: 0 4px;
+    margin-top: 10px;
+    vertical-align: middle;
+}
+.socialicons_nav{                                /* Social Media icons in the navigation bar using flex to place them after the navigation links */
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);                /* Used the translate property to get my nav menu social media icons in place, they kept coming out just below the nav bar */
+    margin-bottom: 4px;    
+}
+.socialicons_nav img {
+    width: 30px;
+    height: auto;
+    margin: 0 4px;
+    margin-top: 6px;
+    vertical-align: middle;
+}
+
+
+.divider {                                     /* I couldn't get the old style HTML divider to show so I created a small bar in illustrator and placed it between the 2 flex containers to look more presentable */
+    width: 1px;
+    background-color: black;
+    margin: 0 20px;
+    height: 200px;
+    align-self: center;
+}
+.divider img {
+    width: 100%;
+    height: 100%;
+}
+.signin {                                    /* Flex container rules for Sign in & cart on the right side-top of navigation */
+    display: flex;
+    justify-content: flex-end;
+    padding-bottom: 5px;
+    padding-right: 40px;
+    font-size: 11px;
+    
+}
+.slider_images {                                
+    display: flex;
+    flex: 70%;
+    flex-wrap: wrap;
+    padding-top: 20px;
+}
+/*These are the styles for the flavors page, the column layout is different than the other pages */
+.flavors-body{
+    display: flex;
+    background: #dcc5f7;
+    border-radius: 6px;
+    flex-wrap:wrap;
+    }
+.flavors-body div > h2 {
+    color:#66359f;
+}
+.flavors-body div > p {
+    font-size:14px;
+    color:#100b00;
+}
+.flavors-body div {
+    flex:1;
+    text-align: center;
+    padding-top: 30px;
+    padding-right: 30px;
+
+}
+.nutritional_info{
+    padding-left: 50px;
+    text-align:center;
+    
+}
+.contact1_img img{
+    flex-shrink: 0;
+    width: 300px;
+    height: auto;
+
+}
+.contact2_img img{
+    flex-shrink: 0;
+    width: 100%;
+    height:auto;
+    
+    
+}
+.image-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+    max-width: 1000px;
+    max-height: 800px;
+    margin: 40px auto;
+}
+.image-grid img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    border-radius: 10px;
+    object-fit: cover;
+}
+.title  {
+    text-align: center;
+}
+/************ DIV Class Section End ***********/
